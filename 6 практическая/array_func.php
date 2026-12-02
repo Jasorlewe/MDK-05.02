@@ -63,8 +63,18 @@ echo implode(', ', $nums);
 ?>
 <h2>Задание 6</h2>
 <?php
-$nums = [2, 43, 0, 5, 77, 8];
+$nums = [0 => 2, 4 => 43, 12 => 0, 3 => 5, 8 => 77, 9 => 8];
 echo 'Исходный массив: ';
-echo implode(', ', $nums); echo '<br>';
+var_dump($nums); echo '<br>';
+$nums = array_values($nums);
 
+echo 'Результат: ';
+var_dump($nums);
+
+echo "<br>Массив из 4 задания: ";
+var_dump($zeroIndexes);
+
+$zeroIndexes = array_values($zeroIndexes);
+echo '<br>Результат: ';
+var_dump($zeroIndexes);
 ?>
