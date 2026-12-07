@@ -20,6 +20,7 @@ echo implode(', ', $nums); echo '<br>';
 $res = array_map(function($item){
     return $item ** 3;
 } , $nums);
+echo 'Результат';
 var_dump($res);
 ?>
 <h2>Задание 3</h2>
@@ -102,7 +103,7 @@ $l = 5;
 $n = 50;
 $res = array_filter($nums, fn($item) => ($item%$m==0) and ($item>=$l) and ($item<=$n));
 
-echo "M = $m, L = $l, N = $n";
+echo "Условия: M = $m, L = $l, N = $n";
 echo '<br>Числа массива кратных M и заключенных в промежутке между L и N: ';
 var_dump($res);
 ?>
