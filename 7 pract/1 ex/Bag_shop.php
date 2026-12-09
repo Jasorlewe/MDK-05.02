@@ -127,3 +127,10 @@ echo $table;
 //конец 3 задания
 
 //4 задание
+
+    $c = 'сумки';
+    $category = array_map(function($product){
+    if ;
+    })
+
+?>
